@@ -1,0 +1,13 @@
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\bin\Debug\Kursevi.exe.config
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\bin\Debug\Kursevi.exe
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\bin\Debug\Kursevi.pdb
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.csproj.AssemblyReference.cache
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.frmKursevi.resources
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.frmUnosKursa.resources
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.Properties.Resources.resources
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.csproj.GenerateResource.cache
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.csproj.CoreCompileInputs.cache
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.exe
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.pdb
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.exe.config
+C:\Users\aleks\Desktop\Aleksa Boskovic 334-24\Kursevi\Kursevi\obj\Debug\Kursevi.FrmDetaljiKursa.resources
